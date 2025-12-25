@@ -1,0 +1,215 @@
+[00:19.57] SPEAKER_00: Hi PERSON_0, nice to meet you.
+[00:21.18] SPEAKER_00: So I understand that you referred here by your GP because you've been...
+[00:26.53] SPEAKER_00: Feeling quite down recently.
+[00:28.40] SPEAKER_01: Yeah, I thought I should.
+[00:30.09] SPEAKER_01: I've been feeling quite bad for it.
+[00:31.71] SPEAKER_01: quite well so I thought.
+[00:33.62] SPEAKER_01: Maybe it's time to see someone about it because I don't want to feel like this anymore.
+[00:37.85] SPEAKER_00: Okay, so.
+[00:39.50] SPEAKER_00: From your notes I saw that you saw the GP about three months ago.
+[00:43.35] SPEAKER_01: Yeah.
+[00:43.81] SPEAKER_00: So how long have you been feeling down altogether?
+[00:46.94] SPEAKER_01: quite a few months before that as well actually but it's gotten pretty bad these past few months so that's kind of why I came.
+[00:56.32] SPEAKER_00: Okay, so has it got worse since you saw your GP?
+[00:58.94] SPEAKER_01: Yeah.
+[01:00.30] SPEAKER_00: Thank you.
+[01:00.79] SPEAKER_00: Okay, so tell me, how are things at the moment?
+[01:04.59] SPEAKER_01: It kind of started just feeling a bit low.
+[01:08.70] SPEAKER_01: wound up about things but...
+[01:11.43] SPEAKER_01: I don't know, just recently I...
+[01:13.59] SPEAKER_01: I just can't really be bothered to do anything. I kind of find it hard to get motivated for things. And I want to, but I really...
+[01:21.59] SPEAKER_01: want to be better but...
+[01:24.19] SPEAKER_01: It's just kind of reaching the end now where I just...
+[01:27.00] SPEAKER_01: I want to do something about it.
+[01:29.26] SPEAKER_00: Okay, so you say that you're feeling ready.
+[01:31.99] SPEAKER_00: Down, really sad.
+[01:33.52] SPEAKER_01: Yeah.
+[01:34.00] SPEAKER_00: and you feel like you haven't got any motivation.
+[01:37.55] SPEAKER_00: And
+[01:38.72] SPEAKER_00: that.
+[01:39.84] SPEAKER_00: Are you okay? Yeah, I'm fine, sorry.
+[01:43.05] SPEAKER_00: Okay.
+[01:44.10] SPEAKER_00: and you haven't got any motivation but it sounds like you're putting quite a lot of pressure on yourself to try and feel a bit better.
+[01:49.58] SPEAKER_01: Yeah, I just...
+[01:50.98] SPEAKER_01: It's kind of hard as well because there's not really anyone to talk about some.
+[01:55.48] SPEAKER_01: I just kind of stay on my own trying to...
+[01:58.82] SPEAKER_01: I don't like to think about it, but...
+[02:01.32] SPEAKER_01: sometime
+[02:02.62] SPEAKER_00: So you say you've been quite isolated, there's not many people around.
+[02:06.39] SPEAKER_01: Yeah, there's no one I can talk to about it.
+[02:09.47] SPEAKER_01: Don't, but less than I understand anyway.
+[02:11.89] SPEAKER_00: Okay, so I'm just going to try and find out a little bit more about you. So I understand that you're an NRP_0 student at uni.
+[02:18.80] SPEAKER_01: Yeah.
+[02:19.36] SPEAKER_00: and you live away from home with some friends, is that right?
+[02:23.13] SPEAKER_01: Yeah.
+[02:23.59] SPEAKER_00: I love you.
+[02:25.03] SPEAKER_00: Okay, so you don't get far from the uni.
+[02:27.53] SPEAKER_00: Um.
+[02:28.11] SPEAKER_00: But you say you live with your friends, but you don't feel like you can talk to them.
+[02:31.76] SPEAKER_01: Yeah, I mean...
+[02:33.22] SPEAKER_01: They're lovely, I get on really well with them.
+[02:37.67] SPEAKER_01: I don't know, I just recently, whenever they want to go out or stuff, I just, I don't want to bring them down. I can't, they don't understand what I'm going through.
+[02:47.21] SPEAKER_01: They don't make fun of how I feel.
+[02:50.20] SPEAKER_01: They don't really understand what it's like.
+[02:52.78] SPEAKER_01: I don't want to go out with them and bring them down and stuff.
+[02:56.73] SPEAKER_00: Okay, so it sounds, do you try and hide the way you're feeling from them?
+[03:00.18] SPEAKER_01: I guess, I mean.
+[03:02.52] SPEAKER_01: it's easier to hide it than to try and explain it all the time when no one really wants to know.
+[03:08.96] SPEAKER_00: So it sounds like you've been feeling down, you've been feeling unmotivated.
+[03:13.27] SPEAKER_00: Um
+[03:14.22] SPEAKER_00: You feel like you want to be better, but actually it sounds like you feel like you can't reach out for help. You can't speak to anybody.
+[03:20.42] SPEAKER_01: No, I don't really talk to my parents about that either.
+[03:24.07] SPEAKER_01: a free v no definitely
+[03:26.39] SPEAKER_00: I'm just going to go back in time a little bit. I suppose I'm just wondering when did all of this start? You said it's been going on for quite a few months.
+[03:33.40] SPEAKER_01: Yeah.
+[03:36.10] SPEAKER_01: I guess.
+[03:37.05] SPEAKER_01: It kind of started when I was actually when I was revising for my exams.
+[03:44.76] SPEAKER_01: I guess the stress.
+[03:44.78] SPEAKER_00: Um
+[03:46.97] SPEAKER_01: I put a lot of stress on myself, I think.
+[03:49.60] SPEAKER_01: I've always wanted to do well for me and...
+[03:52.15] SPEAKER_01: I guess for my parents, so the stress of exams and it was also kind of hard because my parents were going through a bit of a troubled time then.
+[04:02.79] SPEAKER_00: Okay, so this would be like last March, last April? Uh, yeah, I think so. Around that time, so about six months if, and it sounds like a lot was happening, so you had a lot of uni pressure on, and you said that your parents were having...
+[04:19.84] SPEAKER_00: Marital problems.
+[04:23.51] SPEAKER_00: Okay, and...
+[04:24.69] SPEAKER_00: It sounds like that was a real shock to you.
+[04:27.58] SPEAKER_01: Yeah, I guess.
+[04:29.18] SPEAKER_01: It was hard as well because...
+[04:30.99] SPEAKER_01: I wasn't doing well at uni anyway.
+[04:33.62] SPEAKER_01: I guess I just felt a bit guilty. I know it sounds silly, but I felt...
+[04:38.48] SPEAKER_01: Like maybe if I could do better then they would get better but it just wasn't really happening.
+[04:45.37] SPEAKER_00: It sounds like you were trying to work hard and be more successful because you thought that that would make them happier.
+[04:52.86] SPEAKER_00: try and fix things.
+[04:53.98] SPEAKER_01: Yeah, I wanted to make them feel better, but...
+[04:57.75] SPEAKER_01: Just kind of petrified a little, I guess.
+[05:00.70] SPEAKER_00: How did it backfire?
+[05:02.35] SPEAKER_01: I just ended up with them getting worse.
+[05:05.66] SPEAKER_01: I've just been feeling worse since then.
+[05:09.45] SPEAKER_00: Okay, so after the summer, after the exam period, and how did that exam period go for you in the end?
+[05:16.32] SPEAKER_00: thought very well.
+[05:18.53] SPEAKER_00: That's an awful lot of pressure to put on yourself.
+[05:21.64] SPEAKER_00: It's amazing.
+[05:22.11] SPEAKER_01: It's just annoying because...
+[05:23.95] SPEAKER_01: I know I should have done better.
+[05:26.46] SPEAKER_01: I just didn't and I guess I beat myself up a lot about it.
+[05:31.18] SPEAKER_00: Mm-hmm.
+[05:31.93] SPEAKER_00: So you say, I know I should have done better.
+[05:34.95] SPEAKER_01: Thank you.
+[05:36.60] SPEAKER_00: I mean, I suppose hearing it from my perspective, I'm thinking it sounds like you had an awful lot going on.
+[05:41.66] SPEAKER_00: At the time it would be understandable absolutely that you wouldn't do as well as normal. I suppose I'm just wondering if you have very high standards for yourself.
+[05:51.60] SPEAKER_01: probably maybe more than other people.
+[05:55.31] SPEAKER_01: My parents have always kind of...
+[05:57.41] SPEAKER_01: taught me not in a loving way I guess but that.
+[06:01.13] SPEAKER_01: You should do your best but also...
+[06:03.56] SPEAKER_01: get the best and...
+[06:05.87] SPEAKER_01: I agree with that, I think that's the right thing to think, but when I don't do that.
+[06:11.08] SPEAKER_01: I don't know. It annoys me a lot and I worried that it annoys them.
+[06:17.28] SPEAKER_00: So it sounds like you feel you should always do your best. Is that the word you used? And that there isn't any kind of exceptions for that.
+[06:25.71] SPEAKER_01: No.
+[06:26.88] SPEAKER_00: Okay.
+[06:28.01] SPEAKER_00: So I can see then that was a really difficult time for you and that was when your mood started to get lower.
+[06:34.73] SPEAKER_00: and things are still quite bad now.
+[06:37.56] SPEAKER_00: What's the situation with your parents at the moment?
+[06:40.08] SPEAKER_01: Um
+[06:41.69] SPEAKER_01: I think it doesn't sound good, I don't really talk to them a lot but...
+[06:47.48] SPEAKER_01: I don't think they're going through very good. I don't like to talk to them about it because it just makes me feel worse.
+[06:53.96] SPEAKER_00: Okay.
+[06:54.42] SPEAKER_01: but I don't think it's getting any better.
+[06:57.43] SPEAKER_00: be home over the summer.
+[06:59.09] SPEAKER_01: for a little bit, yeah.
+[07:00.77] SPEAKER_00: And how is that?
+[07:02.54] SPEAKER_01: that.
+[07:03.30] SPEAKER_01: Not very fun.
+[07:05.32] SPEAKER_01: Now, it was quite tense all the time.
+[07:09.86] SPEAKER_01: stress me out more than relax me over the summer I guess.
+[07:13.83] SPEAKER_00: Thank you.
+[07:15.20] SPEAKER_00: Bye.
+[07:PHONE_NUMBER_0] SPEAKER_00: Okay, so it sounds like quite a lot has been happening. You've been feeling very low. You've had uni pressure on.
+[07:23.22] SPEAKER_00: You've had problems with your parents' marriage and it sounds like you feel like you can't really reach out to anyone, that you can't understand, but you can't really reach out to your parents right now. You can't really confide in your friends. So I suppose I'm just wondering if you can tell me a bit more about how you've been feeling, I mean, say this past week.
+[07:41.20] SPEAKER_01: Um
+[07:42.95] SPEAKER_01: Really not good, to be honest.
+[07:45.15] SPEAKER_01: I actually...
+[07:47.77] SPEAKER_01: I
+[07:48.33] SPEAKER_01: If I don't have to then I don't really leave the house or get out of bed. I just, I can't.
+[07:53.85] SPEAKER_01: Find the motivation for the things I used to join. I used to love doing sports or going out and now I just prefer to lie in bed and not really do anything.
+[08:03.27] SPEAKER_00: Okay.
+[08:03.81] SPEAKER_01: I missed a few lectures this week that I should have gone.
+[08:06.00] SPEAKER_00: it to.
+[08:07.38] SPEAKER_00: Right.
+[08:08.01] SPEAKER_00: So I suppose I'm just wondering that it's...
+[08:11.52] SPEAKER_00: See if we can...
+[08:13.59] SPEAKER_00: think about one thing, say a lecture. What kind of thoughts do you have about going to that lecture before it happens?
+[08:19.97] SPEAKER_01: and it really see the point anymore if...
+[08:23.17] SPEAKER_01: If I can't do...
+[08:24.76] SPEAKER_01: as well as I should be doing, then what's the point in putting myself in those positions?
+[08:31.32] SPEAKER_01: I just...
+[08:32.98] SPEAKER_01: I can't be bothered anymore to try it.
+[08:36.39] SPEAKER_01: stresses me out more than I need to.
+[08:39.11] SPEAKER_00: Okay, so it sounds like the kind of thoughts you've got on your head are, it's pointless.
+[08:43.37] SPEAKER_00: it's not worth it.
+[08:45.20] SPEAKER_01: Yeah.
+[08:45.66] SPEAKER_00: Do you have any other thoughts in your head when you're just at that point before you go to the lecture?
+[08:51.38] SPEAKER_01: It's so light.
+[08:54.05] SPEAKER_01: I said, no, I...
+[08:56.09] SPEAKER_01: I don't really even deserve to be here if I can't do well enough. I see all these other students are doing well and doing better and want to be there.
+[09:07.44] SPEAKER_01: I don't know why I'm here even at uni to be honest.
+[09:12.39] SPEAKER_00: So it sounds like you feel like you're not as good as other people here.
+[09:15.59] SPEAKER_01: Yeah.
+[09:17.07] SPEAKER_00: Okay, I'm just sorry, is it okay if I take notes as we go through? It's just I'm trying to, I guess, understand what you're telling me and it helps me just to write it down and I'll share this with you later.
+[09:20.16] SPEAKER_01: I love see fluffkinsspr discovery new
+[09:29.63] SPEAKER_00: Okay, so it sounds like those are some quite negative thoughts to have. You're kind of saying, you know, it feels like it's pointless, it's more effort than it's worth, and I don't deserve to be here.
+[09:40.16] SPEAKER_00: I mean, when you have those thoughts, how do you feel?
+[09:45.63] SPEAKER_00: very
+[09:46.00] SPEAKER_01: Like and subscribe.
+[09:47.51] SPEAKER_01: and worthy probably would be the best way to put it kind of.
+[09:52.10] SPEAKER_01: I don't know.
+[09:55.88] SPEAKER_01: lower than normal because then it makes me think about all the things that I should have been doing better.
+[09:57.89] SPEAKER_00: Okay, so it makes...
+[10:02.47] SPEAKER_00: Okay, so what you described there then you said, I'm unworthy, I should be doing lots of things better. Those are kind of what I would call thoughts actually. I suppose I'm trying to understand what it feels like in your gut, what kind of emotions do you feel happier? Do you feel sad? What kind of emotions are you feeling when you have those thoughts?
+[10:24.15] SPEAKER_01: Sad, not happy. No, sad. A bit of anger and frustration as well.
+[10:25.65] SPEAKER_00: Yeah.
+[10:37.48] SPEAKER_00: I notice when you're kind of telling me this, and I know this is quite a heavy topic, but you're kind of laughing. And I suppose I wonder a little bit, how do you feel about having these emotions?
+[10:49.09] SPEAKER_00: Talking about these emotions.
+[10:50.04] SPEAKER_01: Yes.
+[10:52.10] SPEAKER_01: embarrassed
+[10:54.02] SPEAKER_00: Mm-hmm.
+[10:54.49] SPEAKER_01: But I've never yet to talk about it, so it's quite uncomfortable.
+[10:58.96] SPEAKER_01: to be in this situation.
+[11:00.96] SPEAKER_00: Well you're doing a great job because I know that this can be difficult.
+[11:04.39] SPEAKER_00: Okay, so it sounds like some of the thoughts you're describing are, it's pointless, it's more than it's worth, I don't deserve to be here, I'm unworthy. And those kind of thoughts, it sounds like they just flip through your mind.
+[11:18.96] SPEAKER_00: and then you kind of describing different emotions that those lead to. You're kind of describing sad, anger, frustration, embarrassed. What about in your body, what happens?
+[11:28.57] SPEAKER_00: How do you feel, kind of physically?
+[11:28.62] SPEAKER_01: How do you feel?
+[11:32.10] SPEAKER_01: I used to be...
+[11:33.91] SPEAKER_01: I think from those emotions very wound up, very kind of stressed all the time.
+[11:40.20] SPEAKER_01: But recently it's just been a lot more draining than anything.
+[11:44.66] SPEAKER_01: quite lethargic and...
+[11:48.17] SPEAKER_01: can't be bothered anymore and my body reflects that but then when I try and sleep I just can't.
+[11:54.35] SPEAKER_01: seemed to have a satisfied night sleep. It's really, really frustrating.
+[12:00.53] SPEAKER_00: So it sounds like this is affecting you, it's draining you if your energy, like your body can't be bothered. I think that's a really good way of describing it. And you're noticing sleep problems as well.
+[12:10.53] SPEAKER_00: What do you do? So this is, so we're back to the point before the lecture.
+[12:15.03] SPEAKER_00: So you start having these thoughts, these emotions, and you know your body I guess it sounds like those thoughts are quite draining so they'll be draining your energy. What then happens? What do you do next?
+[12:24.75] SPEAKER_01: Um.
+[12:28.77] SPEAKER_01: I kind of focus on the negative thoughts when I probably should not think about them, but I focus on them and then I don't really want to do anything.
+[12:37.72] SPEAKER_01: gonna stay in bed all.
+[12:39.55] SPEAKER_00: So you think even more about those kind of worries that you have. So you do a bit of dwelling and you stay in bed.
+[12:41.11] SPEAKER_01: There's kind of worries that you have.
+[12:47.48] SPEAKER_00: And it sounds like you don't.
+[12:49.02] SPEAKER_00: You haven't tried speaking to your friends about it.
+[12:51.60] SPEAKER_01: No.
+[12:52.49] SPEAKER_00: or speaking to family.
+[12:52.72] SPEAKER_01: speaking to her.
+[12:54.58] SPEAKER_00: Okay, and then after you've done that, so after you've not gone to the lecture, you've stayed in bed, you've kind of spent time, as you said, focusing on those thoughts, those negative thoughts. How do you feel after that? Do you feel better or do you feel worse?
+[13:08.94] SPEAKER_01: I guess I feel a-
+[13:10.99] SPEAKER_01: slightly worse but then
+[13:14.34] SPEAKER_01: a bit numb in a way kind of...
+[13:17.78] SPEAKER_01: once you felt that. Cause...
+[13:19.97] SPEAKER_01: I do feel tired all the time, I just try and...
+[13:22.88] SPEAKER_01: push it out and then you don't really think about anything and it's almost nicer that way than to...
+[13:28.38] SPEAKER_01: keep focusing on how much you're getting wrong and how much you can't do stuff. Sometimes it's better just to...
+[13:35.80] SPEAKER_01: not think about it at all.
+[13:38.11] SPEAKER_00: So it sounds like in some ways it's a bit of a relief to do that.
+[13:41.16] SPEAKER_01: Yeah.
+[13:41.91] SPEAKER_00: but in other ways maybe you think it might make things worse.
+[13:44.88] SPEAKER_01: Probably in the long run, yeah.
+[13:50.38] SPEAKER_01: you

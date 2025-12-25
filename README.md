@@ -33,8 +33,8 @@ For other OS, visit the [official website](https://www.ffmpeg.org/download.html)
 ## How to use
 
 #### Convert audio files to .mp3
-1. Go to ```convert.sh``` and change directory path in line 3 to the directory with audio files. 
-2. Run ```convert.sh```
+1. Go to ```convert.ps1``` and change directory path in line 3 to the directory with audio files. 
+2. Run ```convert.ps1```
 
 #### Running the main script 
 1. The main script requires three command line arguments: (1) HuggingFace token, (2) Directory with audio files, and (3) Directory to save the transcripts. 

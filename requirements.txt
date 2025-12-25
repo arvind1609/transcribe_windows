@@ -1,4 +1,4 @@
-# Tells pip where to find the GPU binaries for Windows/Linux
+# Tells pip where to find the GPU binaries for Windows
 --extra-index-url https://download.pytorch.org/whl/cu124
 
 # Core GPU dependencies
@@ -11,3 +11,7 @@ pyannote.audio==3.1.1
 presidio-analyzer
 presidio-anonymizer
 tqdm
+
+# Critical Version Pins for 3.1.1 Compatibility
+numpy==1.26.4
+huggingface_hub<0.25.0

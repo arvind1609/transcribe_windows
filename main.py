@@ -21,7 +21,7 @@ from torch.torch_version import TorchVersion
 
 torch.serialization.add_safe_globals([TorchVersion])
 
-_WHISPER_MODEL_NAME = "turbo"
+_WHISPER_MODEL_NAME = "small"
 _DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 
 torch.backends.cuda.matmul.allow_tf32 = True
@@ -49,8 +49,7 @@ def transcribe_and_diarize(
         waveform = torch.mean(waveform, dim=0, keepdim=True)
 
     # 2. Run Diarization (Using the in-memory fix from earlier)
-    diarization_result = pipeline({"waveform": waveform, "sample_rate": sample_rate}, num_speakers=2)
-    annotation_obj = diarization_result.speaker_diarization
+    annotation_obj = pipeline({"waveform": waveform, "sample_rate": sample_rate}, num_speakers=2)
 
     full_transcript = []
     segments = list(annotation_obj.itertracks(yield_label=True))
