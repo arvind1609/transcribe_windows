@@ -1,0 +1,13 @@
+# Tells pip where to find the GPU binaries for Windows/Linux
+--extra-index-url https://download.pytorch.org/whl/cu124
+
+# Core GPU dependencies
+torch==2.6.0+cu124
+torchaudio==2.6.0+cu124
+
+# Research specific tools
+openai-whisper
+pyannote.audio==3.1.1
+presidio-analyzer
+presidio-anonymizer
+tqdm
