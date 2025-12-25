@@ -21,7 +21,7 @@ from torch.torch_version import TorchVersion
 
 torch.serialization.add_safe_globals([TorchVersion])
 
-_WHISPER_MODEL_NAME = "small"
+_WHISPER_MODEL_NAME = "turbo"
 _DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 
 torch.backends.cuda.matmul.allow_tf32 = True
